@@ -1,4 +1,4 @@
-# ML Foundations Capstone
+# Used-Vehicle Data Capstone
 
 This Python project cleans a 20,000-listing sample of used vehicles, builds features, and explores how listed prices relate to vehicle age, mileage, and type.
 
